@@ -1,0 +1,44 @@
+# Ключ подписи и пароль к нему — только на своей машине.
+# Уйдут в общий доступ — чужой человек сможет выпустить «обновление» игры
+# от твоего имени.
+keys/
+
+# Что Unity делает сама и что собирается заново.
+unity-cards/*/Library/
+unity-cards/*/Temp/
+unity-cards/*/Obj/
+unity-cards/*/Build/
+unity-cards/*/Builds/
+unity-cards/*/Logs/
+unity-cards/*/UserSettings/
+unity-cards/*/MemoryCaptures/
+unity-cards/*/Recordings/
+unity-cards/*/.vsconfig
+unity-cards/*/*.csproj
+unity-cards/*/*.sln
+
+# Собранные программы: их место в разделе «Releases», а не в коде.
+cards-sharp/build/
+*.apk
+*.aab
+*.zip
+
+# Зеркало проекта, из которого собирается телефонная версия.
+/cards-apk/
+
+# Мелочь от Windows и редакторов.
+Thumbs.db
+desktop.ini
+.vs/
+.idea/
+*.user
+*.suo
+
+# Кэш Python от старой версии игры.
+__pycache__/
+
+# Старый прототип на Python: в общий доступ не выкладываем.
+cards.py
+chip.py
+chips.png
+realchip*.png
